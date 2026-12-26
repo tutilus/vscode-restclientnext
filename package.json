@@ -774,7 +774,7 @@
     "@types/jws": "^3.2.11",
     "@types/mocha": "^10.0.10",
     "@types/node": "25.x",
-    "@types/sanitize-html": "^2.16.1",
+    "@types/sanitize-html": "^2.16.2",
     "@types/vscode": "^1.106.0",
     "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^3.0.0",
