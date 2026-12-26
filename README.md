@@ -1,5 +1,11 @@
 # REST Client Next
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.**
+> Development continues in [**vscode-restclient/vscode-restclient**](https://github.com/vscode-restclient/vscode-restclient), published as **REST Client CE** ([VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=vscode-restclient.restclient) · [Open VSX](https://open-vsx.org/extension/vscode-restclient/restclient) · [Documentation](https://vscode-restclient.github.io/vscode-restclient/)).
+
+> The [vscode-restclient organisation](https://github.com/vscode-restclient) now maintains REST Client with the same goal: the same `.http` format, the same lightweight approach, the same MIT license. I now contribute there.
+
 [![VS Code Marketplace](https://img.shields.io/vscode-marketplace/v/tutilus.rest-client-next?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=tutilus.rest-client-next) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 REST Client Next lets you send HTTP requests and view responses directly
